@@ -20,7 +20,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q NFP_PREDICTOR_ANDROID_PROJECT(1).zip -d .
+          unzip -q "NFP_PREDICTOR_ANDROID_PROJECT(1).zip" -d .
           ls -la nfp_predictor_android
 
       - name: Set up Java 17
